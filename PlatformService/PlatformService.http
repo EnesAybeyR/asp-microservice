@@ -1,0 +1,14 @@
+@PlatformService_HostAddress = http://localhost:5072
+
+GET {{PlatformService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+POST {{PlatformService_HostAddress}}/api/platforms/
+Content-Type: application/json
+
+{
+    "name":"Sqlite",
+    "publisher":"Sqlite inc",
+    "cost":"Free"
+}
